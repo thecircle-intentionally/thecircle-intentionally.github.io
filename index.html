@@ -198,9 +198,11 @@ section{scroll-margin-top:60px}
 .num b{display:block;font:500 clamp(58px,8vw,112px)/.85 var(--serif);font-variant-numeric:lining-nums}.num span{display:block;margin-top:12px;color:var(--soft)}
 #psy{background:var(--ivory);color:var(--ink)}#psy .in{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(32px,6vw,90px);align-items:start}#psy h2{color:#4a0e1b}#psy p{font-size:18px;margin-top:18px}#psy .nm{margin:28px 0 24px;padding-left:20px;border-left:2px solid var(--gold)}#psy .nm b{display:block;font:600 30px/1.1 var(--serif);color:#6d1628}#psy .nm span{display:block;margin-top:4px}#psy small{display:block;font-size:15px;margin-top:14px;color:#5d4543;max-width:30em}#psy h3{font:600 28px/1.1 var(--serif);color:#6d1628}#psy .ck{margin-top:12px}#psy .ck li{border-color:rgba(74,14,27,.22)}#psy .ck li::before{border-color:#6d1628}#psy .cta{background:#4a0e1b;color:#fff}#psy .cta:hover{background:var(--ink)}
 #rev{background:#6d1628}#rev .top{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:end;margin-bottom:36px}#rev .top p{max-width:34em;margin-top:12px;color:#f0d8d0}
-#rl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
-#rl figure{background:var(--ivory);color:var(--ink);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px}#rl blockquote{font:500 24px/1.22 var(--serif)}#rl figcaption{margin-top:auto;font-size:14px;color:#6d1628}
-#rl blockquote{white-space:pre-line;overflow-wrap:anywhere}#rl .lg blockquote{font:400 17px/1.55 Manrope,sans-serif}#rmo{background:none;color:inherit;cursor:pointer;margin:26px auto 0;display:flex}#rmo[hidden]{display:none}#rmo:hover{background:var(--ivory);color:var(--ink)}
+#rl.rs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*max(5vw,20px));padding:0 max(5vw,20px) 4px;scroll-padding:0 max(5vw,20px);scrollbar-width:none}#rl.rs::-webkit-scrollbar{display:none}#rl.any{align-items:flex-start}
+#rl figure{flex:0 0 min(82%,350px);scroll-snap-align:start;margin:0;padding:0 0 24px;border-radius:24px;overflow:hidden;background:var(--ivory);color:var(--ink);display:flex;flex-direction:column}#rl img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+#rl blockquote{font:400 17px/1.55 Manrope,sans-serif;margin:22px 24px 0;white-space:pre-line;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}#rl .dk{background:#3d0b16;color:var(--ivory)}#rl .dk blockquote{margin-top:30px;-webkit-line-clamp:13}#rl .sh blockquote{font:500 25px/1.24 var(--serif);-webkit-line-clamp:12}#rl .dk.sh blockquote{font-size:29px}#rl .op blockquote{display:block;overflow:visible}
+#rl .mr{align-self:start;margin:6px 24px 0;min-height:44px;padding:0;background:none;border:0;cursor:pointer;color:#6d1628;font:600 15px Manrope,sans-serif;text-decoration:underline;text-underline-offset:4px}#rl .mr[hidden],#rl .op .mr{display:none}#rl figcaption{margin:auto 24px 0;padding-top:18px;font-weight:600;font-size:15px;color:#6d1628}#rl .dk figcaption,#rl .dk .mr{color:var(--gold)}
+#rar{display:flex;gap:10px;margin-top:22px}#rar[hidden]{display:none}#rar button{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--gold);background:none;color:var(--gold);cursor:pointer}#rar button:disabled{opacity:.35;cursor:default}#rar svg{width:22px;height:22px}
 .rf{max-width:680px;margin:0 0 44px;scroll-margin-top:90px;padding:4px clamp(20px,4vw,36px) 32px;border-radius:26px;background:#4a0e1b}.rf[hidden],.rok[hidden]{display:none}.rf .fl{margin-top:24px}.rf input[type=text],.rf input[type=tel],.rf textarea{display:block;width:100%;margin-top:10px;padding:14px 18px;font:400 17px/1.5 Manrope,sans-serif;color:var(--ivory);background:rgba(20,4,8,.45);border:1.5px solid rgba(246,237,225,.4);border-radius:16px}.rf textarea{min-height:170px;resize:vertical}.rf ::placeholder{color:#c39d98}.rf .hn{color:#f0d8d0;margin-top:10px;font-size:15px}.rf .cta{border:0;cursor:pointer;margin-top:8px;font:600 17px Manrope,sans-serif}.rf .cta[disabled]{opacity:.55}
 .rok{max-width:680px;margin:0 0 44px;scroll-margin-top:90px;padding:32px;border-radius:26px;background:var(--ivory);color:var(--ink)}.rok b{font:500 clamp(32px,5vw,44px)/1.05 var(--serif);color:#4a0e1b}.rok p{margin-top:10px}@media(max-width:560px){.rf .two2{grid-template-columns:minmax(0,1fr);gap:0}}
 #rl .em{grid-column:1/-1;border:1.5px dashed rgba(246,237,225,.45);border-radius:22px;padding:clamp(32px,6vw,70px) 24px;text-align:center;font:500 italic clamp(24px,3vw,36px)/1.15 var(--serif)}
@@ -273,7 +275,7 @@ section{scroll-margin-top:60px}
 <label class="ag"><input type="checkbox" id="r_c"><span><span data-i="rva">Согласен(на), чтобы мой отзыв анонимно показали на сайте.</span> <a href="#privacy" data-i="d2">Политика конфиденциальности</a></span></label><input type="text" id="r_z" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
 <p class="er" role="alert" id="r_e"></p><button class="cta" id="r_s" data-i="rvg">Отправить отзыв</button></form>
 <div class="rok" id="rok" role="status" hidden><b data-i="rvd">Спасибо, мы получили твой отзыв</b><p data-i="rvd2">Спасибо, что ты с нами 🤍</p></div>
-<div id="rl"></div><button class="ghost" id="rmo" data-i="rmo" hidden>Показать ещё</button></div></section>
+<div id="rl"></div><div id="rar" hidden><button type="button" id="rpv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" id="rnx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div></div></section>
 <section id="join"><div><div><img data-seal alt="THE CIRCLE"><h2 data-i="j">Войди в круг</h2><p data-i="jp">Заполни анкету, и мы договоримся о коротком видеозвонке.</p><a class="cta" href="#apply" data-i="b1">Заполнить анкету</a></div>
 <div class="ln">
 <a class="tg" data-copy="https://t.me/+2iRcqyzNdB0zN2Vk" data-kind="link" href="https://t.me/+2iRcqyzNdB0zN2Vk"><b data-i="b2">Наш Telegram-канал</b><span data-i="b2s">Анонимные анкеты участников и отзывы</span></a>
@@ -308,6 +310,7 @@ section{scroll-margin-top:60px}
 <input id="sh_field" readonly aria-label="Telegram"><button id="sh_copy" data-i="sh_copy">Скопировать</button><button id="sh_close" data-i="sh_close">Закрыть</button></div></div>
 <div class="toast" id="toast"></div>
 <script src="config.js"></script>
+<script src="reviews.js"></script>
 <script>
 {
 /* ---------- тексты на 4 языках ---------- */
@@ -450,13 +453,21 @@ function apply(){CS=null;document.documentElement.classList.remove('tw');documen
 /* ---------- отзывы ----------
    Отзывы приходят из бота: команда нажала «Опубликовать», и текст появился здесь. Имени и контакта в них нет.
    Сюда можно вписать отзыв и вручную, строкой: "Текст отзыва", */
-const REVIEWS=[
-];
-let RL=[],rmax=6;
-function reviews(){const box=$('rl');box.textContent='';const a=[...REVIEWS.map(t=>({t,l:''})),...RL].sort((x,y)=>(y.l===L)-(x.l===L));$('rmo').hidden=a.length<=rmax;
- if(!a.length){const d=document.createElement('div');d.className='em';d.textContent=T[L].re;box.append(d);return}
- a.slice(0,rmax).forEach(v=>{const f=document.createElement('figure'),q=document.createElement('blockquote'),c=document.createElement('figcaption');q.textContent=v.t;if(v.l)q.lang=v.l;if(v.t.length>260)f.className='lg';c.textContent=T[L].an;f.append(q,c);box.append(f)})}
-$('rmo').onclick=()=>{rmax+=12;reviews()};
+let RL=[];
+const RW={ru:{pair:'Пара',he:'Он',she:'Она',m:'Читать полностью',tr:'перевод',p:'Назад',n:'Дальше'},uk:{pair:'Пара',he:'Він',she:'Вона',m:'Читати повністю',tr:'переклад',p:'Назад',n:'Далі'},ro:{pair:'Un cuplu',he:'El',she:'Ea',m:'Citește tot',tr:'traducere',p:'Înapoi',n:'Înainte'},en:{pair:'A couple',he:'He',she:'She',m:'Read more',tr:'translated',p:'Back',n:'Next'}};
+function reviews(){const box=$('rl'),W=RW[L],E=x=>document.createElement(x);box.textContent='';box.className='';
+ const a=[...[...RL].sort((x,y)=>(y.l===L)-(x.l===L)).map(v=>({t:v.t,l:v.l,w:T[L].an})),...(window.TC_REVIEWS||[]).filter(v=>v.show&&v[L]).map(v=>({t:v[L],l:L,i:v.img,w:(W[v.who]||T[L].an)+(v.o!==L?' · '+W.tr:'')}))];$('rar').hidden=a.length<2;
+ if(!a.length){const d=E('div');d.className='em';d.textContent=T[L].re;box.append(d);return}
+ box.className='rs';a.forEach(v=>{const f=E('figure'),q=E('blockquote'),c=E('figcaption');f.className=(v.i?'':'dk ')+(v.t.length<175?'sh':'');if(v.i){const m=E('img');m.loading='lazy';m.alt='';m.width=720;m.height=480;m.src=v.i;m.onerror=()=>{m.remove();f.classList.add('dk')};f.append(m)}
+  q.textContent=v.t;if(v.l)q.lang=v.l;f.append(q);if(v.t.length>150){const b=E('button');b.type='button';b.className='mr';b.textContent=W.m;b.onclick=()=>{f.classList.add('op');box.classList.add('any')};f.append(b)}
+  c.textContent=v.w;f.append(c);box.append(f)});$('rpv').setAttribute('aria-label',W.p);$('rnx').setAttribute('aria-label',W.n);box.scrollLeft=0;rfit();rarr()}
+/* кнопка «Читать полностью» только там, где текст не поместился */
+function rfit(){const z=[...$('rl').querySelectorAll('.mr')].map(b=>{const q=b.previousSibling;return[b,q.clientHeight>0&&q.scrollHeight<=q.clientHeight+3]});z.forEach(([b,h])=>b.hidden=h)}
+function rarr(){const b=$('rl');$('rpv').disabled=b.scrollLeft<8;$('rnx').disabled=b.scrollLeft+b.clientWidth>b.scrollWidth-8}
+const rgo=d=>{const b=$('rl'),f=b.children[0];b.scrollBy({left:d*(f.offsetWidth+14),behavior:still?'instant':'smooth'})};
+$('rpv').onclick=()=>rgo(-1);$('rnx').onclick=()=>rgo(1);$('rl').addEventListener('scroll',rarr,{passive:true});
+{let w=0;new ResizeObserver(()=>{const x=$('rl').clientWidth;if(x&&x!==w){w=x;rfit();rarr()}}).observe($('rl'))}
+document.fonts&&document.fonts.ready.then(rfit);
 /* ---------- кто что видит: карточка сама показывает четыре шага ---------- */
 const swi=$('swi');let sst=0,stm=0;
 function see(i){sst=i;swi.dataset.st=i;$('eyw').textContent=T[L].sl[i][0];[...$('sg').children].forEach((x,k)=>x.classList.toggle('on',k===i))}
